@@ -24,13 +24,13 @@ const services = [
   },
   {
     icon: Megaphone,
-    title: "Google Ads",
+    title: "BTL Marketing",
     description:
       "Performance-focused Google Ads campaigns that help your business reach high-intent customers and generate quality leads.",
   },
   {
     icon: Search,
-    title: "SEO",
+    title: "Permotional Activities",
     description:
       "SEO strategies designed to improve search rankings, increase organic traffic, and build long-term online visibility.",
   },
