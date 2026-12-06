@@ -30,7 +30,7 @@ const services = [
   },
   {
     icon: Search,
-    title: "Permotional Activities",
+    title: "SEO",
     description:
       "SEO strategies designed to improve search rankings, increase organic traffic, and build long-term online visibility.",
   },
