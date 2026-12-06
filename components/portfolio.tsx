@@ -20,13 +20,13 @@ const projects = [
     span: '',
   },
   {
-    title: 'Google Ads Campaigns',
-    category: 'Google Ads',
-    image: '/portfolio-real-estate.png',
-    result:
-      'Search advertising campaigns designed to connect businesses with customers actively searching for their services.',
-    span: '',
-  },
+  title: 'BTL Marketing Campaigns',
+  category: 'BTL Marketing',
+  image: '/portfolio-real-estate.png',
+  result:
+    'On-ground brand activations, promotional campaigns, sampling activities, events, and customer engagement initiatives to increase brand visibility and generate leads.',
+  span: '',
+},
   {
     title: 'SEO Growth Strategy',
     category: 'SEO',
@@ -56,7 +56,7 @@ const projects = [
 const tags = [
   'Social Media',
   'Meta Ads',
-  'Google Ads',
+  'BTL Marketing',
   'SEO',
   'Content Creation',
   'Websites',
