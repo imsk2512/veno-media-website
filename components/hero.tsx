@@ -1,3 +1,4 @@
+
 import Image from 'next/image'
 import {
   ArrowUpRight,
@@ -9,16 +10,6 @@ import {
   Star,
 } from 'lucide-react'
 import { Reveal } from '@/components/reveal'
-
-const marqueeItems = [
-  'Performance Ads',
-  'Content Production',
-  'Creator Campaigns',
-  'Lead Generation',
-  'Influencer Marketing',
-  'Video Editing',
-  'Brand Strategy',
-]
 
 export function Hero() {
   return (
@@ -118,17 +109,6 @@ export function Hero() {
               </div>
             </div>
           </Reveal>
-        </div>
-      </div>
-
-      <div className="mt-12 overflow-hidden border-y border-border py-5 sm:mt-16">
-        <div className="flex w-max animate-marquee items-center gap-10 pr-10">
-          {[...marqueeItems, ...marqueeItems].map((item, i) => (
-            <span key={i} className="flex items-center gap-10 text-xs font-medium text-muted-foreground sm:text-sm">
-              {item}
-              <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-            </span>
-          ))}
         </div>
       </div>
     </section>
