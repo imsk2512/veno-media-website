@@ -1,6 +1,5 @@
 
 import {
-  Megaphone,
   Camera,
   TrendingUp,
   Users,

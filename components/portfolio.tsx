@@ -9,7 +9,7 @@ const projects = [
     category: 'Social Media',
     image: '/portfolio-instagram.png',
     result:
-      'Build a consistent brand presence with strategic content calendars, creative posts, engaging reels, captions, and audience-focused social media management.',
+      'Build a recognizable digital presence through strategic content planning, engaging reels, creative posts, and consistent audience communication.',
     span: 'lg:col-span-2',
   },
   {
@@ -17,7 +17,7 @@ const projects = [
     category: 'Meta Ads',
     image: '/portfolio-branding.png',
     result:
-      'Reach the right audience through creative Facebook and Instagram ad campaigns, strategic targeting, lead generation, and campaign optimization.',
+      'Connect with potential customers through targeted Facebook and Instagram campaigns designed to increase awareness, generate leads, and drive conversions.',
     span: '',
   },
   {
@@ -25,7 +25,7 @@ const projects = [
     category: 'BTL Marketing',
     image: '/portfolio-real-estate.png',
     result:
-      'Take your brand closer to customers with on-ground promotions, brand activations, promotional events, and engaging offline marketing experiences.',
+      'Create memorable offline brand experiences through on-ground promotions, brand activations, promotional events, and direct customer engagement.',
     span: '',
   },
   {
@@ -33,7 +33,7 @@ const projects = [
     category: 'Branding',
     image: '/portfolio-luxury.png',
     result:
-      'Create a distinctive brand identity with logo design, visual guidelines, brand positioning, creative direction, and consistent brand communication.',
+      'Give your business a distinctive identity through logo design, visual systems, brand guidelines, creative direction, and consistent brand communication.',
     span: 'lg:col-span-2',
   },
   {
@@ -41,7 +41,7 @@ const projects = [
     category: 'Content Creation',
     image: '/portfolio-restaurant.png',
     result:
-      'Bring your brand to life with professional graphics, engaging reels, promotional videos, creative campaigns, and high-quality visual storytelling.',
+      'Capture attention with professional graphics, engaging reels, promotional videos, and creative visual storytelling that brings your brand to life.',
     span: 'lg:col-span-2',
   },
   {
@@ -49,7 +49,7 @@ const projects = [
     category: 'Website Development',
     image: '/portfolio-video.png',
     result:
-      'Establish a strong digital presence with modern, responsive, and user-friendly websites designed around your business goals and customer experience.',
+      'Turn your website into a powerful business asset with modern design, responsive development, smooth user experience, and clear brand communication.',
     span: '',
   },
 ]
@@ -75,17 +75,17 @@ export function Portfolio() {
         <Reveal className="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-end">
           <div className="max-w-2xl">
             <p className="text-xs font-semibold uppercase tracking-[0.3em] text-accent sm:text-sm">
-              What We Do
+              Our Expertise
             </p>
 
             <h2 className="mt-4 text-3xl font-semibold leading-tight tracking-tight text-foreground sm:text-5xl">
-              Creative Work. Strategic Thinking. Real Impact.
+              Ideas That Inspire. Creativity That Delivers.
             </h2>
 
             <p className="mt-4 max-w-xl text-base leading-7 text-muted-foreground sm:text-lg">
-              Explore our creative capabilities across digital marketing,
-              branding, content creation, and website development. Every
-              solution is designed to help your business stand out.
+              From digital campaigns and brand identity to content production
+              and website development, we bring creative ideas and strategic
+              thinking together to build stronger brands.
             </p>
           </div>
 

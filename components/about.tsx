@@ -5,18 +5,18 @@ import { Reveal } from '@/components/reveal'
 const pillars = [
   {
     icon: Target,
-    title: 'Strategy That Makes Sense',
-    text: 'We understand your business, audience, and goals before creating marketing strategies that deliver meaningful results.',
+    title: 'Strategy With Purpose',
+    text: 'Every successful brand starts with a clear direction. We understand your business, audience, and objectives before building a strategy that moves your brand forward.',
   },
   {
     icon: Layers,
-    title: 'Creativity That Stands Out',
-    text: 'From engaging content to powerful brand identities, we create experiences that make your business memorable.',
+    title: 'Creativity That Connects',
+    text: 'We turn ideas into meaningful brand experiences through engaging content, impactful visuals, and creative campaigns that capture attention.',
   },
   {
     icon: LineChart,
-    title: 'Focused on Your Growth',
-    text: 'We combine creative thinking, digital marketing, and performance-driven execution to help your business move forward.',
+    title: 'Growth That Matters',
+    text: 'From building your online presence to generating leads and strengthening brand awareness, we focus on solutions that support long-term business growth.',
   },
 ]
 
@@ -42,16 +42,16 @@ export function About() {
 
               <p className="mt-5 max-w-xl text-base leading-7 text-muted-foreground sm:mt-6 sm:text-lg sm:leading-8">
                 Veno Media is a creative marketing agency helping businesses
-                build stronger brands and meaningful connections with their
-                audiences. We bring together social media management, Meta
-                Ads, content creation, BTL marketing, branding, and website
-                development to create a consistent and powerful brand presence.
+                build powerful brand identities and meaningful connections
+                with their audiences. We bring together social media
+                management, Meta Ads, content creation, BTL marketing,
+                branding, and website development under one creative vision.
               </p>
 
               <p className="mt-4 max-w-xl text-base leading-7 text-muted-foreground sm:text-lg sm:leading-8">
-                Our approach combines fresh ideas, strategic thinking, and
-                creative execution to help businesses stand out, connect with
-                customers, and grow with confidence.
+                We believe great marketing is more than just visibility.
+                It is about creating the right impression, reaching the right
+                audience, and turning opportunities into business growth.
               </p>
             </div>
           </Reveal>
