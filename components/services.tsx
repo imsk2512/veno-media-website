@@ -1,12 +1,13 @@
+
 import {
   Megaphone,
   Camera,
-  Clapperboard,
   TrendingUp,
   Users,
   ArrowUpRight,
-  Search,
   Globe,
+  Palette,
+  Store,
 } from "lucide-react";
 
 const services = [
@@ -14,37 +15,37 @@ const services = [
     icon: Users,
     title: "Social Media Management",
     description:
-      "Complete social media management including content planning, posts, reels, captions, hashtags, and audience engagement.",
+      "Build a strong social presence with strategic content planning, creative posts, reels, captions, community management, and consistent brand communication.",
   },
   {
     icon: TrendingUp,
     title: "Meta Ads",
     description:
-      "Targeted Facebook and Instagram ad campaigns designed to generate quality leads, reach, and business growth.",
-  },
-  {
-    icon: Megaphone,
-    title: "BTL Marketing",
-    description:
-      "Performance-focused Google Ads campaigns that help your business reach high-intent customers and generate quality leads.",
-  },
-  {
-    icon: Search,
-    title: "SEO",
-    description:
-      "SEO strategies designed to improve search rankings, increase organic traffic, and build long-term online visibility.",
+      "Reach the right audience through result-driven Facebook and Instagram advertising campaigns focused on brand awareness, quality leads, and conversions.",
   },
   {
     icon: Camera,
     title: "Content Creation",
     description:
-      "Creative posts, reels, graphics, and visual content designed to build a professional and engaging online presence.",
+      "Make your brand stand out with engaging reels, professional graphics, creative videos, and compelling visual content that connects with your audience.",
+  },
+  {
+    icon: Store,
+    title: "BTL Marketing",
+    description:
+      "Connect with customers beyond digital platforms through on-ground promotions, brand activations, events, and impactful promotional campaigns.",
+  },
+  {
+    icon: Palette,
+    title: "Branding",
+    description:
+      "Create a memorable brand identity with strategic positioning, logo design, visual identity, brand guidelines, and consistent brand storytelling.",
   },
   {
     icon: Globe,
     title: "Website Development",
     description:
-      "Modern, responsive websites designed to showcase your business and turn visitors into customers.",
+      "Build a powerful online presence with modern, responsive, and user-friendly websites designed to showcase your business and convert visitors into customers.",
   },
 ];
 
@@ -61,14 +62,14 @@ export function Services() {
           </span>
 
           <h2 className="mt-5 text-3xl font-bold leading-tight text-slate-900 sm:mt-6 sm:text-5xl">
-            Digital Marketing That Helps
-            <span className="text-cyan-500"> Your Business Grow.</span>
+            Everything Your Brand Needs
+            <span className="text-cyan-500"> To Grow.</span>
           </h2>
 
           <p className="mt-5 text-base leading-7 text-slate-500 sm:mt-6 sm:text-lg">
-            From social media management and paid advertising to SEO and
-            content creation, we help businesses build visibility, generate
-            leads, and grow online.
+            From building your brand identity to creating impactful digital
+            campaigns, we deliver creative marketing solutions that help
+            businesses connect, grow, and stand out.
           </p>
         </div>
 
@@ -93,10 +94,13 @@ export function Services() {
                   {service.description}
                 </p>
 
-                <button className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-cyan-600 transition-all group-hover:gap-3 sm:mt-8 sm:text-base">
-                  Learn More
+                <a
+                  href="#contact"
+                  className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-cyan-600 transition-all group-hover:gap-3 sm:mt-8 sm:text-base"
+                >
+                  Let's Talk
                   <ArrowUpRight size={18} />
-                </button>
+                </a>
               </div>
             );
           })}
