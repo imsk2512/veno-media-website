@@ -1,21 +1,22 @@
+
 import { Target, Layers, LineChart } from 'lucide-react'
 import { Reveal } from '@/components/reveal'
 
 const pillars = [
   {
     icon: Target,
-    title: 'Strategy First',
-    text: 'Every campaign starts with sharp positioning and clear, measurable objectives.',
+    title: 'Strategy That Makes Sense',
+    text: 'We understand your business, audience, and goals before creating marketing strategies that deliver meaningful results.',
   },
   {
     icon: Layers,
-    title: 'Creative That Converts',
-    text: 'Scroll-stopping content engineered to build brand equity and drive action.',
+    title: 'Creativity That Stands Out',
+    text: 'From engaging content to powerful brand identities, we create experiences that make your business memorable.',
   },
   {
     icon: LineChart,
-    title: 'Measurable Growth',
-    text: 'Transparent reporting tied to the metrics that move your business forward.',
+    title: 'Focused on Your Growth',
+    text: 'We combine creative thinking, digital marketing, and performance-driven execution to help your business move forward.',
   },
 ]
 
@@ -34,16 +35,23 @@ export function About() {
               </p>
 
               <h2 className="mt-4 text-3xl font-semibold leading-tight tracking-tight text-foreground sm:text-4xl lg:text-5xl">
-                More Than an Agency.
+                We Make Brands
                 <br className="hidden sm:block" />
-                We&apos;re Your Growth Partner.
+                Impossible to Ignore.
               </h2>
 
               <p className="mt-5 max-w-xl text-base leading-7 text-muted-foreground sm:mt-6 sm:text-lg sm:leading-8">
-                Veno Media helps ambitious brands grow through creativity,
-                strategy, and measurable marketing performance. We don&apos;t
-                just create content—we build complete marketing systems that
-                generate real business growth.
+                Veno Media is a creative marketing agency helping businesses
+                build stronger brands and meaningful connections with their
+                audiences. We bring together social media management, Meta
+                Ads, content creation, BTL marketing, branding, and website
+                development to create a consistent and powerful brand presence.
+              </p>
+
+              <p className="mt-4 max-w-xl text-base leading-7 text-muted-foreground sm:text-lg sm:leading-8">
+                Our approach combines fresh ideas, strategic thinking, and
+                creative execution to help businesses stand out, connect with
+                customers, and grow with confidence.
               </p>
             </div>
           </Reveal>

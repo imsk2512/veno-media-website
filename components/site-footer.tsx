@@ -1,3 +1,4 @@
+
 import { Mail, Phone } from 'lucide-react'
 import { Logo } from '@/components/logo'
 import { InstagramIcon, LinkedinIcon, WhatsappIcon } from '@/components/social-icons'
@@ -6,17 +7,19 @@ const quickLinks = [
   { label: 'About', href: '#about' },
   { label: 'Services', href: '#services' },
   { label: 'Portfolio', href: '#portfolio' },
-  { label: 'Why Veno', href: '#why-veno' },
+  { label: 'Why Choose Us', href: '#testimonials' },
   { label: 'Founder', href: '#founder' },
+  { label: 'FAQ', href: '#faq' },
   { label: 'Contact', href: '#contact' },
 ]
 
 const services = [
-  'Influencer Marketing',
   'Social Media Management',
-  'Video Production',
-  'Brand Identity',
-  'Performance Marketing',
+  'Meta Ads',
+  'Content Creation',
+  'BTL Marketing',
+  'Branding',
+  'Website Development',
 ]
 
 const socials = [
@@ -35,8 +38,9 @@ export function SiteFooter() {
             <Logo />
 
             <p className="mt-4 max-w-md text-sm leading-7 text-muted-foreground sm:text-base">
-              Premium creative & influencer marketing agency helping ambitious brands grow through
-              strategy, content, and performance-driven campaigns.
+              Veno Media is a creative digital marketing agency helping
+              businesses build stronger brands through social media,
+              advertising, content, branding, and website development.
             </p>
 
             <div className="mt-6 flex flex-wrap gap-2">
@@ -72,7 +76,7 @@ export function SiteFooter() {
           </div>
 
           <div>
-            <h3 className="text-sm font-semibold text-foreground">Services</h3>
+            <h3 className="text-sm font-semibold text-foreground">Our Services</h3>
             <ul className="mt-4 flex flex-col gap-2.5">
               {services.map((service) => (
                 <li key={service}>
@@ -88,8 +92,8 @@ export function SiteFooter() {
           </div>
 
           <div>
-            <h3 className="text-sm font-semibold text-foreground">Contact</h3>
-            <ul className="mt-4 flex flex-col gap-2.5">
+            <h3 className="text-sm font-semibold text-foreground">Contact Us</h3>
+            <ul className="mt-4 flex flex-col gap-3">
               <li>
                 <a
                   href="mailto:hello@venomedia.in"
@@ -107,6 +111,18 @@ export function SiteFooter() {
                 >
                   <Phone className="h-4 w-4 shrink-0" />
                   +91 75890 11809
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href="https://wa.me/917589011809"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-accent"
+                >
+                  <WhatsappIcon className="h-4 w-4 shrink-0" />
+                  Chat on WhatsApp
                 </a>
               </li>
             </ul>

@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState } from "react";
@@ -5,29 +6,39 @@ import { Plus } from "lucide-react";
 
 const faqs = [
   {
-    question: "How long does a project take?",
+    question: "What services does Veno Media offer?",
     answer:
-      "Timelines depend on the project scope. One-off branding or creative projects usually take a few weeks, while ongoing marketing partnerships begin delivering measurable results within the first month.",
-  },
-  {
-    question: "Do you work with international clients?",
-    answer:
-      "Yes. We collaborate with brands worldwide through online meetings, structured workflows, and seamless communication.",
+      "We offer six core services: Social Media Management, Meta Ads, Content Creation, BTL Marketing, Branding, and Website Development. Our solutions are designed to help businesses build a strong brand presence and grow.",
   },
   {
     question: "Do you offer monthly marketing packages?",
     answer:
-      "Absolutely. We offer flexible monthly plans for social media management, influencer marketing, branding, video production, and performance marketing.",
+      "Yes. We offer flexible monthly plans for social media management, Meta Ads, and ongoing content creation. Contact us to discuss a package that suits your business goals.",
   },
   {
-    question: "Do you provide influencer marketing?",
+    question: "Do you work with businesses of all sizes?",
     answer:
-      "Yes. From creator selection and campaign planning to execution and reporting, we manage complete influencer marketing campaigns.",
+      "Yes. We work with startups, small businesses, growing brands, and established companies. Our approach is tailored to each business's needs and objectives.",
+  },
+  {
+    question: "Can you help build my brand from scratch?",
+    answer:
+      "Absolutely. From brand identity and creative direction to social media presence and website development, we can help you establish a consistent and professional brand.",
+  },
+  {
+    question: "How long does a project take?",
+    answer:
+      "Timelines depend on the type and scope of the project. Branding and website development timelines vary according to requirements, while ongoing marketing services are planned on a monthly basis.",
+  },
+  {
+    question: "Do you work with international clients?",
+    answer:
+      "Yes. We can collaborate with businesses across different locations through online meetings, clear communication, and structured project workflows.",
   },
   {
     question: "How do we get started?",
     answer:
-      "Simply book a discovery call or contact us through our website. We'll understand your goals and recommend the best strategy for your brand.",
+      "Getting started is simple. Contact us through our website, WhatsApp, or email. Share your business goals and requirements, and our team will discuss the right solution for your brand.",
   },
 ];
 
@@ -59,6 +70,7 @@ export function Faq() {
                 <button
                   type="button"
                   onClick={() => setOpen(isOpen ? null : index)}
+                  aria-expanded={isOpen}
                   className="flex w-full items-center justify-between gap-4 text-left"
                 >
                   <h3 className="text-base font-semibold leading-6 text-slate-900 sm:text-xl">

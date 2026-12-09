@@ -1,3 +1,4 @@
+
 'use client'
 
 import { useEffect, useState } from 'react'
@@ -9,8 +10,9 @@ const navItems = [
   { label: 'About', href: '#about' },
   { label: 'Services', href: '#services' },
   { label: 'Portfolio', href: '#portfolio' },
-  { label: 'Why Veno', href: '#why-veno' },
+  { label: 'Why Choose Us', href: '#testimonials' },
   { label: 'Founder', href: '#founder' },
+  { label: 'FAQ', href: '#faq' },
   { label: 'Contact', href: '#contact' },
 ]
 
@@ -33,7 +35,10 @@ export function SiteHeader() {
             <Logo />
           </a>
 
-          <nav className="hidden items-center gap-1 lg:flex" aria-label="Primary navigation">
+          <nav
+            className="hidden items-center gap-1 lg:flex"
+            aria-label="Primary navigation"
+          >
             {navItems.map((item) => (
               <a
                 key={item.href}
@@ -51,10 +56,11 @@ export function SiteHeader() {
               className="inline-flex items-center gap-2 rounded-full bg-brand-gradient px-6 py-3 text-sm font-semibold text-white shadow-lg transition hover:brightness-110"
             >
               <PhoneCall className="h-4 w-4" />
-              Book a Discovery Call
+              Let's Talk
             </a>
           </div>
-                    <button
+
+          <button
             type="button"
             aria-label={open ? 'Close menu' : 'Open menu'}
             aria-expanded={open}
@@ -117,7 +123,7 @@ export function SiteHeader() {
             className="mt-8 inline-flex w-full items-center justify-center gap-2 rounded-full bg-brand-gradient px-6 py-4 text-sm font-semibold text-white shadow-lg transition hover:brightness-110"
           >
             <PhoneCall className="h-4 w-4" />
-            Book a Discovery Call
+            Let's Talk
           </a>
         </div>
       </div>

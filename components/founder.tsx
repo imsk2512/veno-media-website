@@ -1,3 +1,4 @@
+
 import Image from 'next/image'
 import { Mail } from 'lucide-react'
 import { Reveal } from '@/components/reveal'
@@ -31,28 +32,29 @@ export function Founder() {
 
               <div className="flex-1">
                 <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">
-                  Founder
+                  Meet the Founder
                 </p>
-
                 <h2 className="mt-2 text-2xl font-bold leading-tight text-foreground">
                   Salman Khan
                 </h2>
-
                 <p className="mt-1 text-sm font-medium text-secondary">
-                  Founder & CEO
+                  Founder & CEO, Veno Media
                 </p>
               </div>
-            </div>            <div className="mt-6 space-y-4">
+            </div>
+
+            <div className="mt-6 space-y-4">
               <p className="text-sm leading-7 text-muted-foreground">
-                I&apos;m Salman Khan, Founder of Veno Media. We help ambitious
-                brands grow through influencer marketing, premium content,
-                branding, and performance-driven campaigns.
+                I'm Salman Khan, Founder of Veno Media. My vision is to help
+                businesses build a strong brand presence and connect with the
+                right audience through creative thinking and smart marketing.
               </p>
 
               <p className="text-sm leading-7 text-muted-foreground">
-                Today, I lead a team of strategists, creators, and performance
-                marketers dedicated to helping brands stand out, build trust,
-                and achieve measurable business growth.
+                At Veno Media, we bring together social media management,
+                Meta Ads, content creation, BTL marketing, branding, and
+                website development to help businesses move forward with
+                confidence.
               </p>
             </div>
 
@@ -90,7 +92,7 @@ export function Founder() {
           {/* Desktop Text */}
           <Reveal delay={120} className="hidden lg:block">
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">
-              Founder
+              Meet the Founder
             </p>
 
             <h2 className="mt-4 text-4xl font-semibold text-foreground">
@@ -98,20 +100,21 @@ export function Founder() {
             </h2>
 
             <p className="mt-2 text-lg font-medium text-secondary">
-              Founder & CEO
+              Founder & CEO, Veno Media
             </p>
 
             <div className="mt-6 space-y-4 text-lg leading-relaxed text-muted-foreground">
               <p>
-                I'm Salman Khan, Founder of Veno Media. We help ambitious
-                brands grow through influencer marketing, premium content,
-                branding, and performance-driven campaigns.
+                I'm Salman Khan, Founder of Veno Media. My vision is to help
+                businesses build a strong brand presence and connect with the
+                right audience through creative thinking and smart marketing.
               </p>
 
               <p>
-                Today, I lead a team of strategists, creators, and performance
-                marketers dedicated to helping brands stand out, build trust,
-                and achieve long-term success.
+                At Veno Media, we bring together social media management,
+                Meta Ads, content creation, BTL marketing, branding, and
+                website development to help businesses move forward with
+                confidence.
               </p>
             </div>
 

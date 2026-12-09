@@ -1,36 +1,37 @@
+
 import { CheckCircle2 } from "lucide-react";
 import { Reveal } from "@/components/reveal";
 
 const reasons = [
   {
-    title: "Strategy First",
+    title: "All-in-One Marketing",
     description:
-      "Every project begins with a tailored growth strategy built around your business goals and target audience.",
+      "From social media management and Meta Ads to branding and website development, everything your brand needs is under one roof.",
   },
   {
-    title: "Premium Creative Execution",
+    title: "Creative That Connects",
     description:
-      "From branding and content to video production, every asset is crafted to look premium and perform better.",
+      "We create engaging content and meaningful brand experiences that capture attention and connect with your target audience.",
   },
   {
-    title: "Influencer Expertise",
+    title: "Strategy-Driven Approach",
     description:
-      "We connect brands with the right creators to build authentic campaigns that drive trust and engagement.",
+      "Every project starts with understanding your business, audience, and goals so that every action has a clear purpose.",
   },
   {
-    title: "Performance Marketing",
+    title: "Focused on Results",
     description:
-      "Every campaign is optimized using data, analytics, and continuous improvements to maximize ROI.",
+      "We focus on reaching the right audience, improving brand visibility, and creating opportunities for business growth.",
   },
   {
     title: "Transparent Communication",
     description:
-      "Clear updates, timely delivery, and complete transparency throughout every stage of your project.",
+      "Clear communication, regular updates, and a collaborative approach keep you informed throughout every project.",
   },
   {
-    title: "Growth Partnership",
+    title: "Your Growth Partner",
     description:
-      "We don't work like a vendor—we become an extension of your team, focused on long-term business growth.",
+      "We work alongside your business with dedicated creative and marketing support to help your brand move forward.",
   },
 ];
 
@@ -53,8 +54,8 @@ export function Testimonials() {
             </h2>
 
             <p className="mt-5 text-base leading-7 text-slate-500 sm:mt-6 sm:text-lg sm:leading-8">
-              We combine creativity, strategy, influencer marketing, and
-              performance-driven execution to help ambitious brands grow faster.
+              We bring strategy, creativity, and digital expertise together
+              to help businesses build stronger brands and grow with confidence.
             </p>
           </div>
         </Reveal>

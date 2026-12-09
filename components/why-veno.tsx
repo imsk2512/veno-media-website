@@ -1,3 +1,4 @@
+
 import {
   ShieldCheck,
   Lightbulb,
@@ -11,27 +12,27 @@ import { Reveal } from "@/components/reveal";
 const features = [
   {
     icon: ShieldCheck,
-    title: "Results-Driven Approach",
+    title: "Solutions Under One Roof",
     description:
-      "Every campaign is built around measurable growth, real performance, and long-term success.",
+      "From social media and Meta Ads to branding, content creation, BTL marketing, and websites, we bring your marketing needs together.",
   },
   {
     icon: Lightbulb,
-    title: "Creative Thinking",
+    title: "Creative That Connects",
     description:
-      "We combine bold ideas with strategic execution to build brands people remember.",
+      "We turn ideas into meaningful brand experiences through creative visuals, engaging content, and thoughtful communication.",
   },
   {
     icon: TrendingUp,
-    title: "Performance Marketing",
+    title: "Strategy With Purpose",
     description:
-      "Data-backed decisions, continuous optimization, and campaigns focused on ROI.",
+      "Every marketing decision starts with your business goals, helping us focus on the right audience, channels, and opportunities.",
   },
   {
     icon: Users,
-    title: "Dedicated Partnership",
+    title: "A Partner You Can Count On",
     description:
-      "We work as an extension of your team, treating your brand's growth as our own.",
+      "We believe in clear communication, collaborative working, and building long-term relationships with the brands we work with.",
   },
 ];
 
@@ -47,14 +48,14 @@ export function WhyVeno() {
             </span>
 
             <h2 className="mt-5 text-3xl font-bold leading-tight text-slate-900 sm:mt-6 sm:text-5xl">
-              More Than An Agency.
-              <span className="text-cyan-500"> Your Growth Partner.</span>
+              Your Vision.
+              <span className="text-cyan-500"> Our Creative Approach.</span>
             </h2>
 
             <p className="mt-5 text-base leading-7 text-slate-500 sm:mt-6 sm:text-lg sm:leading-8">
-              We don&apos;t just create campaigns—we build long-term growth
-              strategies that help ambitious brands stand out, attract
-              customers, and scale with confidence.
+              We bring creativity, strategy, and execution together to help
+              businesses build a stronger identity, connect with their
+              audience, and create meaningful brand experiences.
             </p>
           </div>
         </Reveal>
@@ -88,12 +89,13 @@ export function WhyVeno() {
             <div className="flex flex-col items-start justify-between gap-6 lg:flex-row lg:items-center">
               <div>
                 <h3 className="text-2xl font-bold leading-tight sm:text-4xl">
-                  Ready To Scale Your Brand?
+                  Let's Make Your Brand Stand Out.
                 </h3>
 
                 <p className="mt-4 max-w-2xl text-sm leading-7 text-slate-300 sm:text-base">
-                  Let&apos;s build powerful campaigns that drive visibility,
-                  engagement, and measurable business growth.
+                  Whether you need better branding, engaging content, digital
+                  marketing, or a new website, we are ready to bring your ideas
+                  to life.
                 </p>
               </div>
 
@@ -101,7 +103,7 @@ export function WhyVeno() {
                 href="#contact"
                 className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-white px-6 py-3.5 text-sm font-semibold text-slate-900 transition hover:scale-105 sm:w-auto sm:px-7 sm:py-4"
               >
-                Let&apos;s Talk
+                Let's Talk
                 <ArrowRight className="h-4 w-4" />
               </a>
             </div>

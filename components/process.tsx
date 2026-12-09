@@ -1,3 +1,4 @@
+
 import { Search, Lightbulb, Clapperboard, Rocket, BarChart3 } from 'lucide-react'
 import { Reveal } from '@/components/reveal'
 
@@ -6,41 +7,41 @@ const steps = [
     number: '01',
     icon: Search,
     title: 'Discover',
-    heading: 'Understand Your Brand',
+    heading: 'Understand Your Business',
     description:
-      'We study your business, audience, goals, and competitors to find the right growth direction.',
+      'We learn about your business, target audience, competitors, and objectives to understand what makes your brand unique.',
   },
   {
     number: '02',
     icon: Lightbulb,
-    title: 'Strategy',
-    heading: 'Build the Growth Plan',
+    title: 'Strategize',
+    heading: 'Plan the Right Approach',
     description:
-      'We create a clear roadmap for content, branding, influencer campaigns, and performance marketing.',
+      'We develop a tailored strategy covering social media, Meta Ads, branding, content creation, and marketing opportunities.',
   },
   {
     number: '03',
     icon: Clapperboard,
     title: 'Create',
-    heading: 'Content That Converts',
+    heading: 'Bring Ideas to Life',
     description:
-      'We produce premium creatives, reels, videos, and campaign assets designed to capture attention.',
+      'Our creative approach transforms ideas into engaging content, visual identities, promotional creatives, and digital experiences.',
   },
   {
     number: '04',
     icon: Rocket,
-    title: 'Launch',
-    heading: 'Execute Across Channels',
+    title: 'Execute',
+    heading: 'Put the Strategy to Work',
     description:
-      'We launch campaigns on the right platforms with clean execution and consistent optimization.',
+      'From digital campaigns and website launches to BTL promotions, we bring your marketing strategy to life across the right channels.',
   },
   {
     number: '05',
     icon: BarChart3,
-    title: 'Scale',
-    heading: 'Measure. Improve. Grow.',
+    title: 'Grow',
+    heading: 'Improve and Move Forward',
     description:
-      'We track performance, refine campaigns, and scale what works to drive measurable business results.',
+      'We review campaign performance, identify opportunities, and refine our approach to support your brand’s long-term growth.',
   },
 ]
 
@@ -57,12 +58,14 @@ export function Process() {
             </span>
 
             <h2 className="mt-5 text-3xl font-semibold leading-tight tracking-tight text-foreground sm:mt-6 sm:text-5xl">
-              A Simple Process.
-              <span className="text-gradient"> Powerful Results.</span>
+              From First Idea to
+              <span className="text-gradient"> Lasting Impact.</span>
             </h2>
 
             <p className="mt-5 text-base leading-7 text-muted-foreground sm:text-lg sm:leading-relaxed">
-              From strategy to execution, every step is designed to deliver measurable growth and long-term brand success.
+              Great results start with the right process. We combine strategic
+              planning, creative execution, and continuous improvement to help
+              your brand move forward.
             </p>
           </div>
         </Reveal>
@@ -100,11 +103,12 @@ export function Process() {
         <Reveal delay={420}>
           <div className="mt-12 rounded-3xl border border-border bg-white p-6 text-center shadow-sm sm:mt-14 sm:p-8">
             <h3 className="text-xl font-semibold text-foreground sm:text-2xl">
-              Ready to grow your brand?
+              Let&apos;s Build Something Great Together.
             </h3>
 
             <p className="mx-auto mt-3 max-w-2xl text-sm leading-7 text-muted-foreground sm:text-base">
-              Let&apos;s turn your vision into measurable business growth with creative strategy and performance-driven execution.
+              Have a business idea or a brand ready to grow? Let&apos;s create
+              the right strategy and turn your vision into reality.
             </p>
 
             <a

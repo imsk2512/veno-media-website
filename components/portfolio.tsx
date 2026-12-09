@@ -9,39 +9,39 @@ const projects = [
     category: 'Social Media',
     image: '/portfolio-instagram.png',
     result:
-      'Complete social media management including content calendars, creative posts, reels, captions, audience engagement, and platform growth strategies.',
+      'Build a consistent brand presence with strategic content calendars, creative posts, engaging reels, captions, and audience-focused social media management.',
     span: 'lg:col-span-2',
   },
   {
-    title: 'Meta Ads Campaigns',
+    title: 'Meta Advertising',
     category: 'Meta Ads',
     image: '/portfolio-branding.png',
     result:
-      'Strategic Facebook and Instagram advertising campaigns, audience targeting, ad creatives, lead generation, and performance optimization.',
+      'Reach the right audience through creative Facebook and Instagram ad campaigns, strategic targeting, lead generation, and campaign optimization.',
     span: '',
   },
   {
-    title: 'BTL Marketing Campaigns',
+    title: 'BTL Marketing & Activations',
     category: 'BTL Marketing',
     image: '/portfolio-real-estate.png',
     result:
-      'On-ground brand activations, promotional campaigns, product sampling, corporate events, outdoor promotions, and customer engagement initiatives.',
+      'Take your brand closer to customers with on-ground promotions, brand activations, promotional events, and engaging offline marketing experiences.',
     span: '',
   },
   {
-    title: 'Branding & Identity',
+    title: 'Brand Identity & Design',
     category: 'Branding',
     image: '/portfolio-luxury.png',
     result:
-      'Building memorable brand identities through logo design, brand guidelines, visual communication, creative direction, and consistent brand positioning.',
+      'Create a distinctive brand identity with logo design, visual guidelines, brand positioning, creative direction, and consistent brand communication.',
     span: 'lg:col-span-2',
   },
   {
-    title: 'Creative Content Creation',
+    title: 'Creative Content Production',
     category: 'Content Creation',
     image: '/portfolio-restaurant.png',
     result:
-      'High-quality social media graphics, reels, videos, carousels, promotional creatives, and engaging visual content for businesses.',
+      'Bring your brand to life with professional graphics, engaging reels, promotional videos, creative campaigns, and high-quality visual storytelling.',
     span: 'lg:col-span-2',
   },
   {
@@ -49,7 +49,7 @@ const projects = [
     category: 'Website Development',
     image: '/portfolio-video.png',
     result:
-      'Modern, responsive, and user-friendly business websites designed to strengthen your online presence and turn visitors into potential customers.',
+      'Establish a strong digital presence with modern, responsive, and user-friendly websites designed around your business goals and customer experience.',
     span: '',
   },
 ]
@@ -57,9 +57,9 @@ const projects = [
 const tags = [
   'Social Media Management',
   'Meta Ads',
+  'Content Creation',
   'BTL Marketing',
   'Branding',
-  'Content Creation',
   'Website Development',
 ]
 
@@ -75,17 +75,17 @@ export function Portfolio() {
         <Reveal className="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-end">
           <div className="max-w-2xl">
             <p className="text-xs font-semibold uppercase tracking-[0.3em] text-accent sm:text-sm">
-              Our Work
+              What We Do
             </p>
 
             <h2 className="mt-4 text-3xl font-semibold leading-tight tracking-tight text-foreground sm:text-5xl">
-              Creative Solutions That Drive Business Growth
+              Creative Work. Strategic Thinking. Real Impact.
             </h2>
 
             <p className="mt-4 max-w-xl text-base leading-7 text-muted-foreground sm:text-lg">
-              Discover how we help businesses grow through strategic digital
-              marketing, creative branding, engaging content, and powerful
-              online experiences.
+              Explore our creative capabilities across digital marketing,
+              branding, content creation, and website development. Every
+              solution is designed to help your business stand out.
             </p>
           </div>
 
